@@ -1,0 +1,11 @@
+   ▲ Next.js 15.3.9 (Turbopack)
+   - Local:        http://localhost:3000
+   - Network:      http://192.168.1.184:3000
+
+ ✓ Starting...
+ ✓ Compiled middleware in 257ms
+ ✓ Ready in 1964ms
+ ○ Compiling / ...
+ ✓ Compiled / in 11.6s
+ GET / 200 in 14229ms
+[?25h
